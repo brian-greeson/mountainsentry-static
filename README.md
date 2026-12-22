@@ -25,7 +25,7 @@ The update uses one shared layout and type system, a restrained green and cream 
 
 ## Privacy policy basis and release work
 
-The policy uses the owner's supplied text dated November 13, 2026. It covers local processing, optional network features and integrations, support submissions, and third-party services. Privacy questions and deletion requests go to support@mountainsentry.com. Review the policy whenever those practices change.
+The December 22, 2026 update expands the company-wide policy to cover connected and interactive services, background location collection, participant sharing, research, de-identified data, purchases, notifications, analytics, advertising, and cross-app tracking. It also explains what happens to stored information when a session ends, permissions change, or an app is deleted. Privacy questions and deletion requests go to support@mountainsentry.com. Review the policy whenever those practices change.
 
 The policy covers collection and use, provider sharing, retention and deletion, consent withdrawal, and contact details described in [Apple's privacy policy requirements](https://developer.apple.com/app-store/review/guidelines/#5.1.1).
 
@@ -33,6 +33,7 @@ Before releasing an app:
 
 - Publish the policy at the existing public `/privacy-policy.html` URL and link it in both App Store Connect and the app.
 - Check the app and its dependencies against the stated practices, and complete the matching [App Privacy disclosures](https://developer.apple.com/app-store/app-privacy-details/).
+- Check consent and opt-out controls, SDK defaults, and privacy manifests. On iOS, keep tracking and IDFA access disabled until [App Tracking Transparency](https://developer.apple.com/app-store/user-privacy-and-data-use/) authorization and respect withdrawal. Test denied and restricted states.
 - Verify that the support and legal mailboxes receive messages and that website provider arrangements support the policy's commitments.
 
 Updating this repository does not deploy the site or validate an app binary, App Store Connect configuration, provider contracts, or mailbox delivery.
